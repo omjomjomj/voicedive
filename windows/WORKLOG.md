@@ -1,5 +1,13 @@
 # VoiceDive Windows 工作紀錄
 
+## 2027-01-01 · GitHub 正式發布 · Asia/Taipei
+
+- [VoiceDive v1.1 for Windows](https://github.com/omjomjomj/voicedive/releases/tag/v1.1) 於 15:08:17（UTC+8）公開，Release ID 為 `506221693`，發布時為 Latest，非草稿、非預覽版。附註標籤 `v1.1` 指向 [c0d0822](https://github.com/omjomjomj/voicedive/commit/c0d08223ff786176660921ec8878883e58907ded)。保留原有 macOS 版及其安裝流程。
+- 使用 Git 2.52.0、GitHub CLI 2.86.0 與 PowerShell 7.7.0。發佈前核對可攜版 3 個檔案與獨立原始碼 24 個檔案，從原始碼 ZIP 解壓後再次建置，通過 527 項核心檢查。先上傳至草稿並核對 GitHub 資產摘要，公開後再用未登入的下載網址驗證。兩個網址均回傳 HTTP 200，ZIP 可開啟，SHA-256 與原始檔及 GitHub 一致。
+- [可攜版 ZIP](https://github.com/omjomjomj/voicedive/releases/download/v1.1/VoiceDive-Windows-x64.zip) 共 94,181 bytes，SHA-256 為 `9e2085b60a9d41ded0d99dfb8180daa9abae890522c913f2acc8ddeeb74ff675`。
+- [Windows 原始碼 ZIP](https://github.com/omjomjomj/voicedive/releases/download/v1.1/VoiceDive-Windows-Source.zip) 共 82,236 bytes，SHA-256 為 `b4445d06283ca8be54b82dd6088405aab22903e2873219fc82700802b6f94044`。
+- 此發布紀錄於標籤建立後補記。復原同版可依標籤或附件，回到移植前的原始碼可參考 `9cbafe3`。未簽章、真人麥克風、Windows 11 與線上模型等限制見下節。
+
 ## 2027-01-01 · 1.1 畫面辨識 · Asia/Taipei
 
 ### 本次變更
