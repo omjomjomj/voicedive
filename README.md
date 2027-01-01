@@ -1,5 +1,9 @@
 ![VoiceDive Windows 版｜用聲音操控電腦](docs/windows/social-preview.jpg)
 
+![VoiceDive Windows 實機示範，從選擇文字口令到語音聽寫與確認，在測試編輯器寫下會議通知](docs/windows/demo.gif)
+
+<sub>Windows v1.1 實機示範 · 18 秒無聲循環｜先用文字口令輸入「大家好。」，再用 Windows 合成語音聽寫「明天下午三點開會」並確認。錄製時使用專用測試編輯器，已縮短等待時間。</sub>
+
 # VoiceDive Windows 版
 
 用繁體中文說「開啟記事本」、「輸入今天是晴天」或「朗讀畫面」，讓 Windows 幫你開啟程式、聽寫和讀出視窗內容。**基本操作可離線使用，不需要 API 金鑰。**
