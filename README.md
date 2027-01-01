@@ -12,13 +12,34 @@
 
 適用於 Windows 10 / 11 x64，需 .NET Framework 4.8 以上。下載可攜版後，解壓縮並執行 `VoiceDive.exe` 即可。
 
-[快速開始](#快速開始) · [快捷鍵](#快捷鍵) · [常用口令](#常用口令) · [語音與常用詞](#語音與常用詞) · [畫面辨識](#畫面辨識) · [隱私與資料](#隱私與資料) · [疑難排解](#疑難排解) · [macOS 版](README.macOS.md)
+[硬體規格](#最低與建議硬體規格) · [快速開始](#快速開始) · [快捷鍵](#快捷鍵) · [常用口令](#常用口令) · [語音與常用詞](#語音與常用詞) · [畫面辨識](#畫面辨識) · [隱私與資料](#隱私與資料) · [疑難排解](#疑難排解) · [macOS 版](README.macOS.md)
 
 <p align="center">
   <img src="docs/windows/console.png" width="720" alt="VoiceDive 控制台顯示待命中、麥克風已關閉、文字口令輸入框、執行按鈕與最近結果">
   <br>
   <sub>Image: P1　控制台｜上方顯示聆聽狀態，下方可輸入文字口令、查看結果。</sub>
 </p>
+
+## 最低與建議硬體規格
+
+**一般使用建議選用 4 核心處理器、8 GB 記憶體，內建顯示晶片即可。** 以下是已安裝 Windows 的整機配置參考。最低欄為基本操作的估算值，尚未在低階電腦上實測，程式也不會檢查核心數或記憶體容量。
+
+| 項目 | 最低配置（基本口令與聽寫） | 建議配置（畫面辨識與多工） |
+|---|---|---|
+| 處理器 | 雙核心 x64 | 4 核心以上 x64 |
+| 記憶體 | 4 GB | 8 GB 以上，常用 4K 畫面並同時開多個程式可選 16 GB |
+| 可用磁碟空間 | 預留 10 MB 供解壓縮與儲存設定 | 預留 20 MB，方便保留一份舊版 |
+| 顯示晶片 | 支援目前 Windows 的內建顯示晶片 | 內建顯示晶片即可，不需獨立顯示卡或 NPU |
+| 螢幕解析度 | 1280 × 720，顯示縮放 100% | 1920 × 1080 以上，方便核對畫面預覽 |
+| 音訊設備 | 語音控制需麥克風，朗讀需喇叭或耳機 | 有降噪麥克風的耳機，可減少環境音與回音 |
+
+- **系統**　Windows 10 / 11 x64 搭配 .NET Framework 4.8 以上。v1.1 已在 Windows 10 22H2 x64 實測，Windows 11 尚未實機驗證。新電腦建議使用仍受支援的 Windows 11 版本。
+- **空間**　v1.1 可攜版 ZIP 約 92 KiB，解壓後約 171 KiB。表中預留空間不含 Windows、.NET Framework 或額外的語音與 OCR 語言套件。
+- **選用功能**　只用文字口令可省去麥克風。聽寫需要對應語言的 Windows 桌面語音辨識引擎。基本口令與本機 OCR 可離線使用。AI 問答與視覺功能需要網路、OpenRouter 金鑰及相容模型，無須在電腦上載入大型模型。
+
+安裝 Windows 本身仍須符合微軟的系統需求。參考 [Windows 11 規格](https://www.microsoft.com/zh-tw/windows/windows-11-specifications)、[Windows 10 支援狀態](https://support.microsoft.com/zh-tw/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025) 和 [.NET Framework 系統需求](https://learn.microsoft.com/zh-tw/dotnet/framework/get-started/system-requirements)。
+
+詳見 [v1.1 圖片辨識記憶體實測](windows/README.md#最低與建議硬體規格)。
 
 ## 快速開始
 
