@@ -1,3 +1,7 @@
+> **Windows v1.1 · x64**　[下載可攜版 ZIP](https://github.com/omjomjomj/voicedive/releases/download/v1.1/VoiceDive-Windows-x64.zip) · [Windows 原始碼 ZIP](https://github.com/omjomjomj/voicedive/releases/download/v1.1/VoiceDive-Windows-Source.zip) · [使用與建置說明](windows/README.md) · [版本說明](https://github.com/omjomjomj/voicedive/releases/tag/v1.1)
+>
+> Windows 版支援繁中語音控制、本機 OCR 和選用的 AI 畫面辨識。解壓縮後執行 `VoiceDive.exe`。下方介紹與安裝包適用於 macOS。
+
 <div align="center">
 
 <a href="https://github.com/KinGao294/voicedive">

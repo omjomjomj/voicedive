@@ -1,3 +1,7 @@
+> **Windows v1.1 · x64**　[Portable ZIP](https://github.com/omjomjomj/voicedive/releases/download/v1.1/VoiceDive-Windows-x64.zip) · [Windows source ZIP](https://github.com/omjomjomj/voicedive/releases/download/v1.1/VoiceDive-Windows-Source.zip) · [Windows guide](windows/README.md) · [Release notes](https://github.com/omjomjomj/voicedive/releases/tag/v1.1)
+>
+> The Windows app supports voice control, local OCR and optional AI screen analysis. Extract the portable ZIP and run `VoiceDive.exe`. The package links and instructions below apply to macOS.
+
 <div align="center">
 
 <a href="https://github.com/KinGao294/voicedive">

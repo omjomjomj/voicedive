@@ -1,3 +1,5 @@
+> **Windows x64** — Follow [windows/README.md](windows/README.md) and build with `pwsh -NoProfile -File .\windows\build.ps1 -Package`. The remaining instructions apply to macOS only.
+
 # Installing VoiceDive with an AI agent
 
 This page is written for the agent. If you are a person, open any AI agent that can run commands on your Mac and tell it:
