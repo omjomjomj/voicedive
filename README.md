@@ -122,6 +122,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\VoiceDive-Windows-x64.zip
 
 ## 畫面辨識
 
+![VoiceDive Windows 視覺點擊實錄，辨識示範相簿中的愛心圖示，黃圈標示位置，確認後愛心轉紅並顯示已加入收藏](docs/windows/vision-demo.gif)
+
+<sub>Windows v1.1 實機示範 · 15 秒無聲循環｜輸入「視覺點擊，愛心圖示」，先核對視窗預覽，再確認黃圈位置。點擊成功後，愛心轉紅，右上角顯示「已加入收藏」。</sub>
+
+**這段示範如何錄製**　VoiceDive 實際擷取測試相簿的畫面，由 ChatGPT 依截圖判讀愛心位置並回傳座標。錄製工具模擬兩次確認，VoiceDive 執行滑鼠點擊。影片已縮短等待時間。畫面中的 `demo/chatgpt-vision` 是測試串接名稱，正式版請選用下方說明的 OpenRouter 視覺模型。
+
 **先試離線讀字。** 打開一份沒有機密資料的文件，把它切到最前面，再說「讀取畫面」。VoiceDive 會從目前視窗的介面元件及 Windows OCR 辨識文字。回到控制台查看「最近結果」，或說「朗讀畫面」讓程式念出內容。
 
 | 口令 | 預期結果 | 是否需要雲端 |
