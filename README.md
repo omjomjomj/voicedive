@@ -1,3 +1,5 @@
+![VoiceDive Windows 版｜用聲音操控電腦](docs/windows/social-preview.jpg)
+
 # VoiceDive Windows 版
 
 用繁體中文說「開啟記事本」、「輸入今天是晴天」或「朗讀畫面」，讓 Windows 幫你開啟程式、聽寫和讀出視窗內容。**基本操作可離線使用，不需要 API 金鑰。**
