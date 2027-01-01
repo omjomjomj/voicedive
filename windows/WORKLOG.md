@@ -1,5 +1,12 @@
 # VoiceDive Windows 工作紀錄
 
+## 2027-01-01 · Windows 首頁教學 · Asia/Taipei
+
+- 基準為 main 的 `2726e3f`。首頁改用臺灣繁體中文，以 Windows v1.1 可攜版為主要入口，加入控制台、口令、設定、常用詞、畫面、點擊預覽六張實際介面截圖。點擊預覽取自專用的測試視窗，無使用者桌面內容、帳戶資料或金鑰。
+- 操作教學涵蓋離線使用、聽寫、快捷鍵、常用詞、OCR、OpenRouter、視覺操作、資料管理及疑難排解。原版 macOS 說明移至 README.macOS.md，內容與 9cbafe3 的原始 README 相同。英文文件的語言連結已同步。
+- PowerShell 7.7.0、Git 2.52.0、GitHub CLI 2.86.0。以 GitHub Markdown 預覽核對六張 PNG、五個表格、圖說、相對路徑和段落連結。使用 v1.1 的口令解析器核對範例，未執行指令。公開下載兩個 v1.1 ZIP 均回傳 HTTP 200，SHA-256 與已發布的資產及本機檔案一致。
+- 僅修改說明文件與圖片，未變更程式、版本標籤或 Release。需要復原時可從 2726e3f 取回首頁或還原本次文件提交。
+
 ## 2027-01-01 · GitHub 正式發布 · Asia/Taipei
 
 - [VoiceDive v1.1 for Windows](https://github.com/omjomjomj/voicedive/releases/tag/v1.1) 於 15:08:17（UTC+8）公開，Release ID 為 `506221693`，發布時為 Latest，非草稿、非預覽版。附註標籤 `v1.1` 指向 [c0d0822](https://github.com/omjomjomj/voicedive/commit/c0d08223ff786176660921ec8878883e58907ded)。保留原有 macOS 版及其安裝流程。

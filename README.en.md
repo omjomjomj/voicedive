@@ -30,7 +30,7 @@
 </p>
 
 <p>
-  <a href="README.md">简体中文</a> &nbsp;|&nbsp; <strong>English</strong>
+  <a href="README.macOS.md">简体中文</a> &nbsp;|&nbsp; <a href="README.md">Windows 繁體中文</a> &nbsp;|&nbsp; <strong>English</strong>
 </p>
 
 <p>
